@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="name detail">
+  <title id="name">说“后面”，有几种摆法？</title>
+  <desc id="detail">三个从上往下看的小场景。相同的前排三块绿色积木，第四块橙色积木分别在左后、中后和右后。</desc>
+  <defs>
+    <pattern id="paper" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.3" fill="#cea96d" opacity=".26"/></pattern>
+    <pattern id="tape" width="13" height="16" patternTransform="rotate(27)" patternUnits="userSpaceOnUse"><rect width="13" height="16" fill="#f7c55c"/><rect width="5" height="16" fill="#ffe6a5"/></pattern>
+    <linearGradient id="tea" x2="0" y2="1"><stop stop-color="#6dceb3"/><stop offset="1" stop-color="#49ad99"/></linearGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffce68"/><stop offset="1" stop-color="#f9a03c"/></linearGradient>
+    <g id="row">
+      <rect y="6" width="336" height="291" rx="26" fill="#d4be90"/>
+      <rect width="336" height="291" rx="26" fill="#fffdf3" stroke="#e7d6b1" stroke-width="2"/>
+      <rect x="111" y="-10" width="114" height="26" transform="rotate(-4 169 2)" fill="url(#tape)"/>
+      <path d="M79 63h-22q-11 0-11 10v39q0 11 11 11h42q10 0 10-11V74q0-11-11-11z M170 63h-22q-11 0-11 10v39q0 11 11 11h42q10 0 10-11V74q0-11-11-11z M261 63h-22q-11 0-11 10v39q0 11 11 11h42q10 0 10-11V74q0-11-11-11z" fill="none" stroke="#cdb589" stroke-dasharray="6 6" stroke-width="3"/>
+      <g fill="#1b645e"><rect x="43" y="157" width="69" height="70" rx="13"/><rect x="134" y="157" width="69" height="70" rx="13"/><rect x="225" y="157" width="69" height="70" rx="13"/></g>
+      <g fill="url(#tea)" stroke="#328573" stroke-width="2"><rect x="43" y="150" width="69" height="69" rx="13"/><rect x="134" y="150" width="69" height="69" rx="13"/><rect x="225" y="150" width="69" height="69" rx="13"/></g>
+      <path d="M51 170q0-12 12-12h19m60 12q0-12 12-12h19m60 12q0-12 12-12h19" fill="none" stroke="#adedd0" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <g id="piece">
+      <rect x="43" y="63" width="69" height="70" rx="13" fill="#b0692a"/>
+      <rect x="43" y="56" width="69" height="69" rx="13" fill="url(#sun)" stroke="#d7822b" stroke-width="2"/>
+      <path d="M78 66Q79 88 100 90Q79 92 78 115Q76 92 55 90Q76 88 78 66" fill="#fffbdf"/>
+    </g>
+  </defs>
+  <rect width="1200" height="380" rx="24" fill="#f7eed9"/><rect width="1200" height="380" rx="24" fill="url(#paper)"/>
+  <g font-size="29" fill="#183e3c" font-weight="bold" font-family="system-ui,'Microsoft YaHei','PingFang SC',sans-serif" text-anchor="middle">
+    <g transform="translate(50 43) rotate(-1 168 163)"><use href="#row"/><use href="#piece"/><text x="168" y="270">左边那块后面</text></g>
+    <g transform="translate(432 43) rotate(.8 168 163)"><use href="#row"/><use href="#piece" x="91"/><text x="168" y="270">中间那块后面</text></g>
+    <g transform="translate(814 43) rotate(-.8 168 163)"><use href="#row"/><use href="#piece" x="182"/><text x="168" y="270">右边那块后面</text></g>
+  </g>
+</svg>
