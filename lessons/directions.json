@@ -1,0 +1,62 @@
+{
+  "id": "directions",
+  "title": "会换位的卡片",
+  "goal": "听懂 left 和 right，用英语指挥家长把卡片移到指定位置。",
+  "intro": "画三张卡片，分别画圆形、正方形和三角形。和家长并排坐，照图排好。每走一步，就和旁边那张卡片换个位置。",
+  "rounds": [
+    {
+      "id": "left",
+      "prompt": "Move the circle one step left. 圆形会和谁换位？",
+      "choices": ["三角形", "正方形"],
+      "correctIndex": 1,
+      "hint": "找到圆形。伸出左手，看看圆形左边紧挨着谁。",
+      "explanation": "left 是向左。圆形向左走一步，和正方形换位，正方形就到了中间。",
+      "teach": "把卡片摆回原样。请家长听你说英语再动手，先别用手指方向。",
+      "ask": "我刚才把圆形往右移了，你能说出那个提醒我往左的词吗？",
+      "scene": {
+        "kind": "directions",
+        "items": [
+          { "shape": "square", "color": "blue" },
+          { "shape": "circle", "color": "red" },
+          { "shape": "triangle", "color": "gold" }
+        ]
+      }
+    },
+    {
+      "id": "right",
+      "prompt": "Move the square one step right. 换好后，谁在中间？",
+      "choices": ["三角形", "圆形", "正方形"],
+      "correctIndex": 0,
+      "hint": "先用一根手指按住正方形，再用另一根按住它右边的卡片。让它们交换位置。",
+      "explanation": "right 是向右。正方形到了最右边，三角形补上了中间的空位。",
+      "teach": "先照口令换好位置。再用英语指挥家长，把三角形送回最右边。三角形叫 triangle。",
+      "ask": "这次又要往右。你说的哪个词告诉我该拿三角形？",
+      "scene": {
+        "kind": "directions",
+        "items": [
+          { "shape": "circle", "color": "gold" },
+          { "shape": "square", "color": "blue" },
+          { "shape": "triangle", "color": "red" }
+        ]
+      }
+    },
+    {
+      "id": "command",
+      "prompt": "圆形想和正方形换位。你会给圆形哪句口令？",
+      "choices": ["Move the circle one step left.", "Move the circle one step right."],
+      "correctIndex": 1,
+      "hint": "从圆形出发，用手指划到正方形。手指往哪边走了？",
+      "explanation": "正方形在圆形右边。这次要说 right，圆形才能和正方形换位。",
+      "teach": "让家长照你的英语口令完成换位。接着，仍然指挥圆形，想办法让它回到原来的位置。",
+      "ask": "回去时只要换一个英语词。你把哪个词换成了哪个词？",
+      "scene": {
+        "kind": "directions",
+        "items": [
+          { "shape": "triangle", "color": "blue" },
+          { "shape": "circle", "color": "gold" },
+          { "shape": "square", "color": "red" }
+        ]
+      }
+    }
+  ]
+}

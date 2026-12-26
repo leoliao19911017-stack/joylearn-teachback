@@ -1,0 +1,15 @@
+{
+  "name": "joylearn-teachback",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Three hands-on, offline lessons for learning by teaching.",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./src/engine.mjs",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "check": "node scripts/check-public.mjs"
+  }
+}
